@@ -15,3 +15,12 @@ Websites can display links to iOS apps. Check [iTunes](https://developer.apple.c
 HTTPS servers may advertise various protocols via NPN ( Next Protocol Negotiation ) or the more recent [ALPN](https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation) (Application Layer Protocol Negotiation).  This checks for server support of HTTP2, Speedy and HTTP1.1.  
 
 Currently this code only works with NPN. 
+
+### Check HSTS
+Checks for the (HTTP Strict Transport Security)[https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security] headers.
+
+### Check HTTPS Redirect
+Checks for redirection from HTTP -> HTTPS.
+
+### Check Certificate Expiry
+Check SSL Certificates have at least 30 days of validity.
