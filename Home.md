@@ -17,7 +17,7 @@ HTTPS servers may advertise various protocols via NPN ( Next Protocol Negotiatio
 Currently this code only works with NPN. 
 
 ### Check HSTS
-Checks for the (HTTP Strict Transport Security)[https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security] headers.
+Checks for the [HTTP Strict Transport Security](https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security) HTTP headers.
 
 ### Check HTTPS Redirect
 Checks for redirection from HTTP -> HTTPS.
